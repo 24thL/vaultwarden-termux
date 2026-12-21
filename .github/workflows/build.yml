@@ -64,7 +64,7 @@ jobs:
           RUSTFLAGS: "-C target-feature=+crt-static -C strip=symbols"
         run: |
           cd vaultwarden
-          cross build --features sqlite,vendored_openssl --release --target aarch64-unknown-linux-musl
+          cross build --features sqlite --release --target aarch64-unknown-linux-musl
 
       - name: create release
         uses: softprops/action-gh-release@v2
